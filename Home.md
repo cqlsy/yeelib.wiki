@@ -14,11 +14,13 @@
 
 ### Using Geth
 * [Command‐line Options](https://github.com/cqlsy/yeelib/wiki/Command%E2%80%90line-Options)
-* [Home](https://github.com/cqlsy/yeelib/wiki)
-* [Home](https://github.com/cqlsy/yeelib/wiki)
-* [Home](https://github.com/cqlsy/yeelib/wiki)
-* [Home](https://github.com/cqlsy/yeelib/wiki)
-* [Home](https://github.com/cqlsy/yeelib/wiki)
-* [Home](https://github.com/cqlsy/yeelib/wiki)
-* [Home](https://github.com/cqlsy/yeelib/wiki)
+* [Connecting To The Network](https://github.com/cqlsy/yeelib/wiki/Connecting-To-The-Network)
+* [JavaScript Console](https://github.com/cqlsy/yeelib/wiki/JavaScript-Console)
+* [Managing Your Accounts](https://github.com/cqlsy/yeelib/wiki/Managing-Your-Accounts)
+* [Mining](https://github.com/cqlsy/yeelib/wiki/Mining)
+* [Private Networks](https://github.com/cqlsy/yeelib/wiki/Private-Networks)
+* [FAQ](https://github.com/cqlsy/yeelib/wiki/FAQ)
+* [Metrics](https://github.com/cqlsy/yeelib/wiki/Metrics)
+
+### For dApp Developers
 
