@@ -20,14 +20,14 @@ The password must be at least 10 characters.</p>
 <div class="language-shell highlighter-rouge"><div class="highlight"><pre class="highlight"><code>clef init
 </code></pre></div></div>
 
-<p><img src="./Getting Started with Geth _ Go Ethereum_files/clef-init.gif" alt="Clef init command"></p>
+<p><img src="https://geth.ethereum.org/static/images/clef-init.gif" alt="Clef init command"></p>
 
 <h2 id="create-accounts">Create accounts</h2>
 
 <p>Create two accounts with the <code class="language-plaintext highlighter-rouge">clef newaccount</code> command,
 set a password for each of them, and note the public address for each.</p>
 
-<p><img src="./Getting Started with Geth _ Go Ethereum_files/clef-account-new.gif" alt="Create new account command"></p>
+<p><img src="https://geth.ethereum.org/static/images/clef-account-new.gif" alt="Create new account command"></p>
 
 <p>Clef outputs a debug message about <code class="language-plaintext highlighter-rouge">Failed to reload keystore contents</code>, we fix that in a later step.</p>
 
