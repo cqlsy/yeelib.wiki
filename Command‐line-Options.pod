@@ -1,7 +1,5 @@
     <div class="col-md-9" id="content">
       
-        <h1 class="featurette-heading">Command-line Options</h1>
-      
       <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>$ geth --help
 NAME:
    geth - the go-ethereum command line interface
