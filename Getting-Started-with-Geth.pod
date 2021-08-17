@@ -1,7 +1,5 @@
   <div class="col-md-9" id="content">
       
-        <h1 class="featurette-heading">Getting Started with Geth</h1>
-      
       <p>To use Geth, you need to install it first. You can install Geth in a variety
 of ways that you can find in the “<a href="https://geth.ethereum.org/docs/install-and-build/installing-geth">Install and Build</a>” section.
 These include installing it via your favorite package manager, downloading a
