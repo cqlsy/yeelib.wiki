@@ -10,7 +10,7 @@ endpoint management.</p>
       <li><a href="https://geth.ethereum.org/docs/rpc/ns-admin#example" id="markdown-toc-example">Example</a></li>
     </ul>
   </li>
-  <li><a href="https://geth.ethereum.org/docs/rpc/ns-admin#admin_datadir" id="markdown-toc-admin_datadir">admin_datadir</a>    <ul>
+  <li><a href="#admin_datadir" id="markdown-toc-admin_datadir">admin_datadir</a>    <ul>
       <li><a href="https://geth.ethereum.org/docs/rpc/ns-admin#example-1" id="markdown-toc-example-1">Example</a></li>
     </ul>
   </li>
