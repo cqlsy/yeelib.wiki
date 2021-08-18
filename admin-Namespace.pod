@@ -6,8 +6,8 @@ a fine grained control over your Geth instance, including but not limited to net
 endpoint management.</p>
 
 <ul id="markdown-toc">
-  <li><a href="https://geth.ethereum.org/docs/rpc/ns-admin#admin_addpeer" id="markdown-toc-admin_addpeer">admin_addPeer</a>    <ul>
-      <li><a href="https://geth.ethereum.org/docs/rpc/ns-admin#example" id="markdown-toc-example">Example</a></li>
+  <li><a href="#admin_addpeer" id="markdown-toc-admin_addpeer">admin_addPeer</a>    <ul>
+      <li><a href="#example" id="markdown-toc-example">Example</a></li>
     </ul>
   </li>
   <li><a href="#admin_datadir" id="markdown-toc-admin_datadir">admin_datadir</a>    <ul>
