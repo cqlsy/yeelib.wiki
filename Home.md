@@ -44,3 +44,8 @@
 * [personal Namespace](https://github.com/cqlsy/yeelib/wiki/personal-Namespace)
 * [txpool Namespace](https://github.com/cqlsy/yeelib/wiki/txpool-Namespace)
 
+### For Geth Developers
+* [Developer Guide](https://github.com/cqlsy/yeelib/wiki/Developer-Guide)
+* [Code Review Guidelines](https://github.com/cqlsy/yeelib/wiki/Code-Review-Guidelines)
+* [Issue Handling Workflow](https://github.com/cqlsy/yeelib/wiki/Issue-Handling-Workflow)
+* [DNS Discovery Setup Guide](https://github.com/cqlsy/yeelib/wiki/DNS-Discovery-Setup-Guide)
